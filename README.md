@@ -8,7 +8,7 @@
 
 ###
 
-<p align="left">🚀 Aspiring Front End Developer <br>🎨 Bringing creative value to web development backed up by design knowledge<br>⚡️ Quick learner blending creativity and technical skills</p>
+<p align="left">🚀 Software Developer <br>🎨 Bringing creative value to web development backed up by design knowledge<br>⚡️ Quick learner blending creativity and technical skills</p>
 
 ###
 
